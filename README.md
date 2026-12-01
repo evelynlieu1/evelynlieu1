@@ -1,25 +1,21 @@
 # Hi, I'm Evelyn
 
-Penultimate-year **Data Science & Finance** student at the University of Sydney (graduating Nov 2027).
-I like data work where checking the numbers changes the answer.
+**Data Science & Finance** student at the University of Sydney, graduating Nov 2027.
+Interested in risk and data analytics, with finance domain knowledge and hands-on experience using AI and automation on AWS.
 
-- **Now:** ESG Research & Data Analyst Intern, ATMS Global (green tourism project)
-- **Before:** Data Engineer Intern, Zuuup: built a dataset of 11,803 courses across 42 Australian universities
-- **Looking for:** analyst roles in data, commercial analytics, risk, markets and finance
+- **Looking for:** credit risk, data and markets analyst internships (full-time 17 Dec 2026 to 19 Feb 2027)
+- **Experience:** ESG Research & Data Analyst Intern, ATMS Global (Aug 2026 - Oct 2026); Data Engineer Intern at a startup (Apr 2026 - Jul 2026), where I built a dataset of 11,803 university courses with every figure tagged to its source
 
-**Tools:** Python (pandas, NumPy, SciPy) · R (tidyverse, ggplot2) · SQL · Excel · Git · Quarto
+**Tools:** Python (pandas, NumPy, SciPy, scikit-learn) · SQL (joins, CTEs, window functions) · R · Excel · Git · AWS (Lambda, EventBridge, S3, SES)
 
-**Finance:** valuation, capital budgeting and investment appraisal (NPV, IRR), capital structure, yield curves and bond hedging, margin and VaR backtesting
-
-### Selected projects
+### Top projects
 
 | Project | What it shows |
 |---|---|
-| [Yield Curve vs RBA](https://github.com/evelynlieu1/yield-curve-rba) | Tested whether the yield curve predicts RBA cash-rate decisions, 2017-2026. Forward rates halved the error of a "no change" guess (31 vs 67 bp at 6 months), but not significantly (p = 0.11). A 3-factor bond hedge lost to duration because of one badly estimated period; a 2-factor hedge won throughout. |
-| [Margin Stress Backtest](https://github.com/evelynlieu1/margin-stress-backtest) | Backtested four initial-margin rules on Brent and AUD/USD, 2007-2026. The EWMA rule was breached twice as often as its 1% target on oil falls. In the March 2026 oil spike, a hedger needed about USD 100m in cash per USD 100m hedged within a month. |
-| [GP Clinic Site Selection, Sydney](https://github.com/evelynlieu1/gp-clinic-site-selection-sydney) | Scored 680 Sydney suburbs. Found the first ranking was wrong (7 of its top 10 had no GP data) and rebuilt it. The top suburb came first in 55% of 400 re-runs, so the answer is a shortlist of four. |
-| [Telstra Capital Structure](https://github.com/evelynlieu1/telstra-capital-structure) | Contributed to a five-person Corporate Finance II report on Telstra's leverage against TPG, Optus and Aussie Broadband, FY19 to FY25. Worked on the Optus estimate. |
-| [Remote Working & Mental Health](https://github.com/evelynlieu1/remote-working-and-mental-health) | Group project (DATA1002): cleaned a UK survey extract and ran a one-way ANOVA across four work-from-home groups (n = 6,271). No significant difference in distress (p = 0.24). |
-| [Sentiment Lens](https://github.com/evelynlieu1/sentiment-lens) | Reddit sentiment and emotion dashboard using pre-trained RoBERTa models, run locally (Next.js). |
+| [Yield Curve vs RBA](https://github.com/evelynlieu1/yield-curve-rba) | Tested whether forward rates from the RBA's yield curve forecast cash rate decisions, 2017 to 2026. They roughly halved the error of a "no change" forecast (31 vs 67 bp at 6 months), though the gain was not statistically significant. A 2-factor bond hedge beat a duration hedge throughout. |
+| [Margin Stress Backtest](https://github.com/evelynlieu1/margin-stress-backtest) | Backtested four initial-margin rules on Brent and AUD/USD, 2007 to 2026. The standard EWMA rule was breached on oil falls more than twice as often as its 1% target. In the March 2026 oil spike, a producer hedging USD 100m needed about USD 100m in cash within 20 business days. |
+| [Private Credit Fund Document Checks on AWS](https://github.com/evelynlieu1/rental-and-fund-data-checks) | A daily AWS pipeline that checks whether four private credit funds' own documents agree. An LLM pulls each figure with its page and supporting evidence, and code checks that evidence is on that page. Of 73 flags, 6 were real disagreements worth raising with the manager. |
+
+Also built: a home loan arrears early-warning study on one million US home loans, and a consumer credit scorecard with monthly monitoring (write-ups on request).
 
 [LinkedIn](https://www.linkedin.com/in/evlmth) · evelynlieu1@gmail.com
